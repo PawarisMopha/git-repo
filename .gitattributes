@@ -2,3 +2,5 @@
 git_ssh text eol=lf
 repo text eol=lf
 hooks/* text eol=lf
+
+.github/workflows/*.lock.yml linguist-generated=true
